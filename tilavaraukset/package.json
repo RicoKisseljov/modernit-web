@@ -1,0 +1,11 @@
+
+{
+  "name": "tilavaraukset",
+  "version": "1.0.0",
+  "description": "Tilojen vapaiden aikojen laskenta",
+  "main": "nayta-vapaat.js",
+  "scripts": {
+    "vapaat": "node nayta-vapaat.js",
+    "test": "node --test"
+  }
+}
